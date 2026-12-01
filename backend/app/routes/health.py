@@ -1,0 +1,7 @@
+from flask import Blueprint, jsonify
+health_bp = Blueprint("health", __name__, url_prefix="/api")
+
+
+@health_bp.get("/health")
+def health():
+    return jsonify({"status": "ok", "provider": "lm_studio", "local_only": True})

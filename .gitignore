@@ -1,0 +1,32 @@
+﻿# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and uploaded/generated data
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.db
+*.db-*
+instance/
+data/
+uploads/
+uploads/**
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
