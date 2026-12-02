@@ -8,3 +8,4 @@ av>=11,<19
 langchain-text-splitters>=1.0,<2
 sentence-transformers>=5.0,<6
 chromadb>=1.5,<2
+streamlit>=1.40,<2
